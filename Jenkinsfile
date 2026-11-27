@@ -16,5 +16,11 @@ pipeline {
                 sh 'cat Jenkinsfile'
             }
         }
+        stage('From Git') {
+            steps {
+                echo 'Ye stage Git se aaya, Jenkins UI se nahi'
+            }
+        }
     }
 }
+
