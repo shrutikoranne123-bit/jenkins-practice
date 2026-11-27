@@ -19,7 +19,6 @@ pipeline {
         stage('From Git') {
             steps {
                 echo 'Ye stage Git se aaya'
-                echo 'Jenkins UI se nahi'
             }
         }
     }
